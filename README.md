@@ -4,11 +4,11 @@
 
 ---
 
-### 🚀 Overview
+### Overview
 
 Sentinel AI is a specialized Digital Signal Processing (DSP) system designed to identify speakers in a multi-person environment without relying on cloud-based biometrics. By extracting unique **Acoustic Fingerprints** (MFCCs) and applying **Statistical Pattern Matching**, the system diarizes meetings—labeling "who said what" locally and securely on the edge.
 
-### 🛠️ Core Engineering Principles (ECE Focus)
+### Core Engineering Principles (ECE Focus)
 
 This project is built on fundamental Signal Processing theories rather than high-level "black-box" libraries:
 
@@ -19,7 +19,7 @@ This project is built on fundamental Signal Processing theories rather than high
 
 ---
 
-### 📂 Project Structure
+### Project Structure
 
 ```text
 Sentinel-DSP/
